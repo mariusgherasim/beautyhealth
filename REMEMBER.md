@@ -1775,3 +1775,10 @@ Tombola afiliaților: minimum 5 comenzi valide în noiembrie → vouchere de 500
   - 25.11: 56 Vitamine & Suplimente, 18 Mama și copilul, 9 Dispozitive medicale.
 - Numele produselor rămân cum sunt în feed (ex. „NorMens Acne”, „Nevralgistop”) — e numele comercial al produsului, ca la Aronia.
 - `brands.js`: REFFLOR, NORMENS, PROFECUND, NATALVIT, RHEUMA (pagini de brand).
+
+## 29. Promoții decembrie 2026 (04.12.2026)
+
+- `drmax-ofertele-decembrie` (1–31.12): Ofertele Lunii Decembrie la Dr. Max — -50% la marca proprie, „3 la preț de 2”, reduceri la branduri naționale. Link: drmax.ro/ofertele-lunii.
+- `drmax-ofertele-lunii` (cardul general, fără dată de final) are acum `incepe: "2027-01-01"`: e ascuns în decembrie, ca să nu apară de două ori, și reapare singur pe 1 ianuarie. Lunar, se poate face la fel: card nou pentru luna respectivă + `incepe` pe cardul general.
+- `farmec-christmas-shopping` (4–10.12): -25% în coș la minimum 2 produse; nu se aplică la produsele din alte promoții, cutii și seturi cadou; nu se cumulează. Link: farmec.ro.
+- Sticker Farmec (stânga jos, `#fb-sticker` în `Layout.astro`) reactivat pentru Christmas Shopping, 4–10.12: „-25% · În coș la 2 produse”, cu countdown, pe paginile Ten, Corp, Păr, Machiaj, Parfumuri și paginile brandurilor Farmec/Gerovital/Aslavital. Duce direct pe farmec.ro (quicklink `1dfbc028f`), într-un tab nou. Previzualizare: `?fbtest=2026-12-06`.

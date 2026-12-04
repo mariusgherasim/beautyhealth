@@ -221,7 +221,9 @@ const absoluteOgImage = new URL(ogImage, "https://beauty-healths.com").href;
     </script>
     <!-- ── END TOMBOLA STICKER ── -->
 
-    <!-- ── FARMEC BLACK FRIDAY STICKER: teasing 30 oct, early access 5 nov, până pe 23 nov 2026 ── -->
+    <!-- ── FARMEC STICKER: Black Friday (30 oct – 23 nov 2026) și Christmas Shopping (4–10 dec 2026) ── -->
+    <!-- Christmas Shopping: -25% în coș la minimum 2 produse, 4–10 dec; duce direct pe farmec.ro (linkul de afiliere),
+         pe paginile Farmec + Parfumuri. Previzualizare: ?fbtest=2026-12-06 -->
     <!-- În stânga jos, doar pe paginile cu produse Farmec (Ten, Corp, Păr, Machiaj și paginile brandurilor Farmec/Gerovital/Aslavital).
          Acolo alternează cu stickerul „Farmec 15 ani” (tombola, până pe 18 nov). Duce la /farmec-black-friday/.
          ⚠️ Data de final 23 nov e presupusă (perioada comisionului de 10%) — corecteaz-o aici și în promotii.js dacă Farmec anunță alta. -->
@@ -269,7 +271,7 @@ const absoluteOgImage = new URL(ogImage, "https://beauty-healths.com").href;
         var el = document.getElementById('fb-sticker');
         if (!el) return;
         var p = location.pathname;
-        var pagina = /^\/(ingrijire-ten|ingrijire-corp|ingrijire-par|machiaj)\//.test(p) || /\/brand\/(farmec|gerovital|aslavital)/.test(p);
+        var pagina = /^\/(ingrijire-ten|ingrijire-corp|ingrijire-par|machiaj|parfumuri)\//.test(p) || /\/brand\/(farmec|gerovital|aslavital)/.test(p);
         if (!pagina || p.indexOf('/farmec-black-friday/') === 0) return;
         // ?fbtest=2026-11-10 — previzualizare pentru o anumită zi (doar pentru verificare)
         var t = (location.search.match(/fbtest=([\d-]+)/) || [])[1];
@@ -277,9 +279,25 @@ const absoluteOgImage = new URL(ogImage, "https://beauty-healths.com").href;
         var acum = function () { return new Date(Date.now() + offset); };
         var DE_LA = new Date('2026-10-30T00:00:00+02:00'), START = new Date('2026-11-05T00:00:00+02:00'), FINAL = new Date('2026-11-23T23:59:59+02:00');
         var n = acum();
+        // Christmas Shopping Event, 4–10 dec 2026: -25% în coș la minimum 2 produse
+        var XS = new Date('2026-12-04T00:00:00+02:00'), XF = new Date('2026-12-10T23:59:59+02:00');
+        if (n >= XS && n <= XF) {
+          el.href = 'https://event.2performant.com/events/click?ad_type=quicklink&aff_code=676a7e7d9&unique=1dfbc028f&redirect_to=https%253A//www.farmec.ro/';
+          el.target = '_blank'; el.rel = 'noopener sponsored';
+          document.getElementById('fbs-big').textContent = '-25%';
+          document.getElementById('fbs-label').innerHTML = 'În coș<br>la 2 produse';
+          document.querySelector('#fb-sticker .fbs-brand').textContent = 'Farmec · Christmas Shopping';
+          document.getElementById('fbs-desc').textContent = 'Minimum 2 produse pe comandă, pe farmec.ro';
+          document.getElementById('fbs-cdt').textContent = 'Se termină în';
+          document.getElementById('fbs-cta').textContent = 'Vezi ofertele →';
+          el.addEventListener('click', function () {
+            if (typeof gtag === 'function') gtag('event', 'bh_campaign_click', { campaign: 'farmec-christmas-shopping', position: 'sticker' });
+          });
+          DE_LA = XS; START = XS; FINAL = XF;
+        }
         if (n < DE_LA || n > FINAL) return;
         var pre = n < START, end = pre ? START : FINAL;
-        if (!pre) {
+        if (!pre && n < XS) {
           document.getElementById('fbs-big').textContent = 'BF';
           document.getElementById('fbs-label').innerHTML = 'Black Friday<br>Beauty Kingdom';
           document.getElementById('fbs-desc').textContent = 'Gerovital și seturi cadou, pe farmec.ro';

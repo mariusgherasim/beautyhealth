@@ -60,6 +60,21 @@ export const promotii = [
     categorii: ["ingrijire-ten", "ingrijire-par", "ingrijire-corp"],
     verificat: "2026-11-09",
   },
+  // ── Farmec: Christmas Shopping Event, 4–10.12.2026 (anunț 2Performant din 04.12.2026)
+  {
+    id: "farmec-christmas-shopping",
+    magazin: "Farmec",
+    domeniu: "farmec.ro",
+    titlu: "Christmas Shopping la Farmec: -25% în coș când comanzi minimum 2 produse",
+    descriere: "Între 4 și 10 decembrie, reducerea de 25% se aplică automat în coș la orice comandă cu cel puțin 2 produse, pe farmec.ro. Nu se aplică la produsele aflate deja în alte promoții, la cutiile și seturile cadou și nu se cumulează cu alte oferte. Doar online, în limita stocului.",
+    reducere: "-25%",
+    cod: null,
+    link: "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=676a7e7d9&unique=1dfbc028f&redirect_to=https%253A//www.farmec.ro/",
+    incepe: "2026-12-04",
+    expira: "2026-12-10",
+    categorii: ["ingrijire-ten", "ingrijire-corp", "ingrijire-par", "machiaj", "parfumuri"],
+    verificat: "2026-12-04",
+  },
   // ── Farmec: Black Friday în Beauty Kingdom — early access 5 nov (BeautyCLUB + newsletter), apoi până pe 23 nov
   //    ⚠️ Data de final pentru clienți nu era în mesajul Farmec: 23 nov e presupusă (= perioada comisionului de 10%).
   {
@@ -146,6 +161,22 @@ export const promotii = [
     categorii: ["vitamine-suplimente"],
     verificat: "2026-10-22",
   },
+  // ── Dr. Max: Ofertele Lunii Decembrie, 1–31.12.2026 (anunț 2Performant din 04.12.2026)
+  {
+    id: "drmax-ofertele-decembrie",
+    magazin: "Dr. Max",
+    domeniu: "drmax.ro",
+    titlu: "Ofertele lunii decembrie la Dr. Max: -50% la marca proprie și 3 la preț de 2",
+    descriere: "Până pe 31 decembrie: produsele marca proprie Dr. Max la jumătate de preț, oferte „3 la preț de 2” și reduceri la cele mai populare branduri naționale, la dermatocosmetice, suplimente, produse pentru mamă și copil, frumusețe și îngrijire.",
+    reducere: "-50%",
+    cod: null,
+    link: "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=676a7e7d9&unique=6390e3cfb&redirect_to=https%253A//www.drmax.ro/ofertele-lunii",
+    incepe: "2026-12-01",
+    expira: "2026-12-31",
+    categorii: ["vitamine-suplimente", "ingrijire-ten", "ingrijire-corp", "mama-si-copilul", "machiaj"],
+    verificat: "2026-12-04",
+  },
+  // Cardul general „Ofertele lunii” e ascuns în decembrie (îl înlocuiește cel de mai sus) și reapare singur pe 1 ianuarie.
   {
     id: "drmax-ofertele-lunii",
     magazin: "Dr. Max",
@@ -155,6 +186,7 @@ export const promotii = [
     reducere: "Ofertă",
     cod: null,
     link: "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=676a7e7d9&unique=6390e3cfb&redirect_to=https%253A//www.drmax.ro/ofertele-lunii",
+    incepe: "2027-01-01",
     expira: null,
     categorii: ["vitamine-suplimente", "ingrijire-ten", "mama-si-copilul"],
     verificat: "2026-11-14",
